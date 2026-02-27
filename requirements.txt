@@ -1,0 +1,12 @@
+tavily-python>=0.3.0
+openai>=1.0.0
+neo4j>=5.0.0
+streamlit>=1.28.0
+streamlit-lottie>=0.0.5
+pyvis>=0.3.2
+python-dotenv>=1.0.0
+requests>=2.31.0
+httpx>=0.24.0
+reka-api>=0.2.0
+pandas>=2.0.0
+pillow>=10.0.0

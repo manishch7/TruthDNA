@@ -1,0 +1,47 @@
+# Environment files
+.env
+.env.*
+
+# Virtualenv
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Neo4j local files
+neo4j.conf
+
+# Build / distribution
+dist/
+build/
+
+# Secrets
+*.pem
+*.key
+credentials.json
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment
+.env
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# VSCode
+.vscode/

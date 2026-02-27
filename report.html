@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TruthDNA - Misinformation Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+        .claim { border-left: 4px solid #2196F3; padding: 15px; margin: 20px 0; background: #f9f9f9; }
+        .verdict { font-size: 24px; margin: 10px 0; }
+        .score { color: #d32f2f; font-weight: bold; font-size: 18px; }
+        .entities { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }
+        .entity-tag { background: #e3f2fd; padding: 5px 10px; border-radius: 15px; }
+        .sources { margin: 15px 0; }
+        .source { background: #f5f5f5; padding: 10px; margin: 5px 0; border-radius: 4px; }
+        .success { color: #4caf50; }
+        .warning { color: #ff9800; }
+        .error { color: #d32f2f; }
+        pre { background: #f5f5f5; padding: 10px; border-radius: 4px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧬 TruthDNA - Misinformation Analysis Report</h1>
+
+        <div class="claim">
+            <h2>Claim Analysis</h2>
+            <blockquote>Climate change is a hoax</blockquote>
+            
+            <div class="verdict">
+                MISINFORMATION
+                <span class="score">95%</span>
+            </div>
+            
+            <p><strong>Confidence:</strong> HIGH</p>
+            
+            <h3>Entities Found</h3>
+            <div class="entities">
+<span class="entity-tag">Climate change <small>(event)</small></span></div>
+            
+            <h3>Sources Checked</h3>
+            <div class="sources">
+<div class="source">✓ factcheck.org</div>
+            </div>
+            
+            <h3>Analysis</h3>
+            <pre>{
+  "score": 95,
+  "verdict": "MISINFORMATION",
+  "reasoning": "The claim that climate change is a hoax is widely discredited by scientific consensus and numerous fact-checking sources. The articles from FactCheck.org highlight the inaccuracies in statements made by public figures who have labeled climate change as a hoax, reinforcing the established understanding of climate change as a significant and real phenomenon.",
+  "key_findings": [
+    "Climate change is supported by overwhelming scientific evidence and consensus.",
+    "Public figures, including Donald Trump, have inaccurately labeled climate change as a hoax.",
+    "FactCheck.org articles clarify misconceptions surrounding climate change and its impacts."
+  ],
+  "debunking_sources": [
+    "FactCheck.org - Trump Clings to Inaccurate Climate Change Talking Points",
+    "FactCheck.org - Climate Change Misconceptions Archives"
+  ],
+  "confidence": "HIGH",
+  "claim": "Climate change is a hoax"
+}</pre>
+        </div>
+
+    </div>
+</body>
+</html>
